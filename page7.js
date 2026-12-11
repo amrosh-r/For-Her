@@ -2,7 +2,7 @@ function renderPage7(container) {
   const VIDEO_SRC = "her-video.mp4"; // Change to your actual video file name/path
   const WEB3FORMS_ACCESS_KEY = "63065be2-cf1c-4489-9c4d-2caa29dc6886";
 
-  container.innerHTML = `
+   container.innerHTML = `
     <div style="
       display: flex;
       flex-direction: column;
